@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Prompt Slotter プライバシーポリシー</title>
+  <style>
+    :root {
+      --text: #1a1a2e;
+      --muted: #5c6478;
+      --border: #e6e8ee;
+      --accent: #4f46e5;
+      --bg: #ffffff;
+      --panel: #f7f8fb;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Hiragino Sans", "Hiragino Kaku Gothic ProN", "Segoe UI", Meiryo, sans-serif;
+      font-size: 16px;
+      line-height: 1.8;
+      color: var(--text);
+      background: var(--bg);
+    }
+
+    .wrap {
+      max-width: 760px;
+      margin: 0 auto;
+      padding: 32px 20px 64px;
+    }
+
+    h1 {
+      margin: 0 0 8px;
+      font-size: clamp(1.5rem, 4vw, 1.9rem);
+      line-height: 1.35;
+      color: #2e2a6b;
+    }
+
+    .updated {
+      margin: 0 0 28px;
+      font-size: 0.92rem;
+      color: var(--muted);
+    }
+
+    .lead {
+      margin: 0 0 28px;
+      padding: 16px 18px;
+      background: var(--panel);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+    }
+
+    h2 {
+      margin: 36px 0 12px;
+      padding-bottom: 6px;
+      font-size: 1.15rem;
+      border-bottom: 1px solid var(--border);
+    }
+
+    p, li {
+      font-size: 0.98rem;
+    }
+
+    ul {
+      margin: 0 0 12px;
+      padding-left: 1.3em;
+    }
+
+    li {
+      margin-bottom: 6px;
+    }
+
+    a {
+      color: var(--accent);
+      word-break: break-all;
+    }
+
+    .contact {
+      margin-top: 40px;
+      padding: 18px;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      background: var(--panel);
+    }
+
+    .contact h2 {
+      margin-top: 0;
+      border-bottom: none;
+      padding-bottom: 0;
+    }
+
+    footer {
+      margin-top: 40px;
+      padding-top: 16px;
+      border-top: 1px solid var(--border);
+      font-size: 0.85rem;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <h1>Prompt Slotter プライバシーポリシー</h1>
+    <p class="updated">最終改定日：2026年7月14日</p>
+
+    <p class="lead">
+      Prompt Slotter（以下「本拡張機能」）は、ユーザーのプライバシーを尊重します。
+      本ポリシーは、本拡張機能が取り扱う情報の種類、利用目的、保存方法、外部送信の有無について説明します。
+      本拡張機能は Chrome ウェブストアの Limited Use 要件に従います。
+    </p>
+
+    <h2>1. 取得または利用する情報</h2>
+    <p>本拡張機能は、機能提供のために次の情報を取得または利用します。</p>
+    <ul>
+      <li>ユーザーが選択したWebページ上のテキスト</li>
+      <li>ページタイトル</li>
+      <li>ページURL</li>
+      <li>ドメイン</li>
+      <li>コピー日時</li>
+      <li>ユーザーが作成したプロンプトテンプレート</li>
+      <li>選択中のテンプレート</li>
+      <li>プロンプト履歴</li>
+      <li>設定情報</li>
+      <li>PRO版ライセンスキー</li>
+      <li>匿名端末識別情報</li>
+    </ul>
+
+    <h2>2. 利用目的</h2>
+    <p>取得または利用する情報は、次の目的でのみ使用します。</p>
+    <ul>
+      <li>選択テキストをAIプロンプトテンプレートへ差し込むため</li>
+      <li>生成したプロンプトをクリップボードへコピーするため</li>
+      <li>テンプレートや設定を端末内に保存するため</li>
+      <li>PRO版ライセンス認証を行うため</li>
+      <li>プロンプト履歴を表示するため</li>
+    </ul>
+
+    <h2>3. 保存場所</h2>
+    <ul>
+      <li>テンプレート、設定、履歴は Chrome の <code>chrome.storage.local</code> に保存されます。</li>
+      <li>選択テキスト、URL、生成プロンプト、履歴、テンプレート本文を開発者のサーバーへ送信することはありません。</li>
+    </ul>
+
+    <h2>4. 外部送信</h2>
+    <ul>
+      <li>PRO版ライセンス認証時のみ、ライセンスキーと匿名端末識別情報を Lemon Squeezy License API へ送信します。</li>
+      <li>選択テキスト、ページURL、ページタイトル、生成プロンプト、テンプレート本文、プロンプト履歴は Lemon Squeezy へ送信しません。</li>
+      <li>通常のコピー操作やテンプレート編集では外部通信を行いません。</li>
+    </ul>
+
+    <h2>5. 第三者提供</h2>
+    <ul>
+      <li>法令に基づく場合を除き、ユーザーデータを第三者に販売または提供しません。</li>
+      <li>ライセンス認証に必要な範囲で Lemon Squeezy を利用します。</li>
+    </ul>
+
+    <h2>6. 広告利用</h2>
+    <p>取得情報を広告配信、マーケティング、信用調査、融資判断には使用しません。</p>
+
+    <h2>7. データ削除</h2>
+    <ul>
+      <li>拡張機能の設定画面から、履歴や設定を削除できます。</li>
+      <li>Chrome から本拡張機能を削除することで、関連するローカルデータも削除されます。</li>
+    </ul>
+
+    <h2>8. セキュリティ</h2>
+    <ul>
+      <li>外部通信には HTTPS を使用します。</li>
+      <li>ライセンスキーをログに出力しません。</li>
+      <li>必要最小限の情報のみを扱います。</li>
+    </ul>
+
+    <h2>9. Chromeウェブストアの Limited Use 要件</h2>
+    <p>
+      本拡張機能は、Chrome ウェブストアのユーザーデータに関するポリシーおよび
+      Limited Use 要件に従います。ユーザーデータを拡張機能の中核機能以外の目的で利用せず、
+      転送、販売、広告利用を行いません。
+    </p>
+
+    <section class="contact">
+      <h2>10. お問い合わせ</h2>
+      <p>
+        本ポリシーに関するお問い合わせは、次のメールアドレスまでご連絡ください。<br>
+        <a href="mailto:simanagasi411@gmail.com">simanagasi411@gmail.com</a>
+      </p>
+    </section>
+
+    <footer>
+      Prompt Slotter Privacy Policy · Last updated: 2026-07-14
+    </footer>
+  </main>
+</body>
+</html>
